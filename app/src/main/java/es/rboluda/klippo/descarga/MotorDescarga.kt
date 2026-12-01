@@ -265,11 +265,17 @@ class MotorDescarga(private val context: Context) {
     }
 
     // Orden natural: video-2 antes que video-10
-    private fun archivosDescargados(carpeta: File): List<File> =
-        carpeta.listFiles { f -> f.extension in EXTENSIONES }
+    private fun archivosDescargados(carpeta: File): List<File> {
+        // Algunas webs (LinkedIn) dan el vídeo en una URL sin extensión: yt-dlp lo guarda como
+        // .unknown_video y, si el cambio a MP4 no se hace, se renombra (ya es un MP4)
+        carpeta.listFiles { f -> f.extension == "unknown_video" }?.forEach {
+            it.renameTo(File(it.parentFile, it.nameWithoutExtension + ".mp4"))
+        }
+        return carpeta.listFiles { f -> f.extension in EXTENSIONES }
             ?.sortedBy { it.nameWithoutExtension.substringAfter('-', "0").toIntOrNull() ?: 0 }
             ?.takeIf { it.isNotEmpty() }
             ?: error(context.getString(R.string.descarga_sin_archivo))
+    }
 
     // ¿Tiene el archivo alguna pista de audio? (se lee el propio MP4, sin red)
     private fun tieneAudio(archivo: File): Boolean {

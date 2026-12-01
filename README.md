@@ -7,7 +7,7 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
-  <b>Descarga, recorta y comparte vídeos de YouTube, TikTok, X, Instagram y Facebook.</b><br>
+  <b>Descarga, recorta y comparte vídeos de YouTube, TikTok, X, Instagram, Facebook y LinkedIn.</b><br>
   Sin publicidad. Sin cuentas. Sin restos en tu galería.<br>
   Los vídeos se borran solos: Klippo vacía su caché cada hora.
 </p>
@@ -52,7 +52,8 @@ lo contrario:
 ## Qué hace
 
 **Descargar**
-- YouTube, TikTok, X, Instagram y Facebook (y muchas webs más gracias a yt-dlp), y canciones de Spotify.
+- YouTube, TikTok, X, Instagram, Facebook y LinkedIn (también sus enlaces cortos lnkd.in), y muchas
+  webs más gracias a yt-dlp, además de canciones de Spotify.
 - Carruseles de Instagram y X: se descargan todos sus vídeos, cada uno por separado.
 - **Desde Spotify** (listas, álbumes o canciones, sin cuenta): Klippo lee las canciones, busca
   cada una en YouTube y te dice si lo encontrado es *idéntico* (verde), *parecido* (amarillo) o

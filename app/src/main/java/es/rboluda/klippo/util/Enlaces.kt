@@ -10,6 +10,9 @@ object Enlaces {
     private val DOMINIOS_SOPORTADOS = listOf(
         "youtube.com", "youtu.be", "tiktok.com", "x.com", "twitter.com", "instagram.com",
         "facebook.com", "fb.watch", "fb.com", "open.spotify.com", "spotify.link",
+        // LinkedIn: publicaciones (linkedin.com/posts/…, /feed/update/…) y enlaces cortos lnkd.in,
+        // que yt-dlp sigue hasta la publicación
+        "linkedin.com", "lnkd.in",
     )
 
     // Las apps suelen compartir "Mira este vídeo https://..." : se queda solo la URL

@@ -7,7 +7,7 @@
 <p align="center"><a href="README.md">Español</a> · <b>English</b></p>
 
 <p align="center">
-  <b>Download, trim and share videos from YouTube, TikTok, X, Instagram and Facebook.</b><br>
+  <b>Download, trim and share videos from YouTube, TikTok, X, Instagram, Facebook and LinkedIn.</b><br>
   No ads. No accounts. Nothing left behind in your gallery.<br>
   Videos delete themselves: Klippo clears its cache every hour.
 </p>
@@ -52,7 +52,8 @@ gallery with files you only wanted to forward once. Klippo does the opposite:
 ## What it does
 
 **Download**
-- YouTube, TikTok, X, Instagram and Facebook (and many more sites thanks to yt-dlp), plus songs from Spotify.
+- YouTube, TikTok, X, Instagram, Facebook and LinkedIn (including lnkd.in short links), many more
+  sites thanks to yt-dlp, plus songs from Spotify.
 - Instagram and X carousels: every video in the post is downloaded, each on its own.
 - **From Spotify** (playlists, albums or songs, no account needed): Klippo reads the songs,
   searches each one on YouTube and tells you whether the result is *identical* (green),
